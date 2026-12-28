@@ -1,0 +1,7 @@
+<style>@font-face{font-family:W;src:url(../../../fonts/words.woff2);font-weight:500}</style><canvas id=c width=1360 height=2000></canvas><script>
+document.fonts.load('500 100px W').then(async()=>{const x=c.getContext('2d');x.fillStyle='#000';x.fillRect(0,0,1360,2000);x.fillStyle=x.strokeStyle='#fff';x.textAlign='center';x.lineJoin='round';
+const L=(t,y,s,sp,b)=>{x.font='500 '+s+'px W';x.letterSpacing=sp+'px';x.lineWidth=b;x.fillText(t,680+sp/2,y);x.strokeText(t,680+sp/2,y)};
+L('EVERY WORLD',520,150,10,4);L('BEGINS WITH',710,150,10,4);L('SOMEONE WHO',900,150,10,4);L('IMAGINES IT.',1090,150,10,4);
+x.fillRect(560,1235,240,5);x.save();x.translate(680,1237);x.rotate(Math.PI/4);x.fillRect(-13,-13,26,26);x.restore();
+L('CREATED BY JAY P.',1420,104,9,4);
+const b=await new Promise(r=>c.toBlob(r));await fetch('/text.png',{method:'POST',body:b});document.title='done'})</script>
